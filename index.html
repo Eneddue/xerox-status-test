@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Xerox Device Status Test</title>
+</head>
+<body>
+
+<h1>Printer status</h1>
+
+<script>
+  // 2 minuty
+  const period = 120000;
+
+  // wyliczamy stan na podstawie czasu
+  const state = Math.floor(Date.now() / period) % 2;
+
+  if (state === 0) {
+    document.write("<div>Device Summary</div>");
+  }
+</script>
+
+</body>
+</html>
